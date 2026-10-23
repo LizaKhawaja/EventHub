@@ -18,7 +18,7 @@ I built this project to get hands-on experience with building a real-world backe
 ## Features
 
 - User signup & login with JWT authentication
-- Role-based access (Admin, Organizer, Attendee)
+- Role-based access (Organizer, Attendee)
 - Organizers can create and manage events with multiple performers
 - Attendees can browse and filter events by city and category
 - Ticket booking system with automatic waitlist management
